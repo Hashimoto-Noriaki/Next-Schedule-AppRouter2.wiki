@@ -1,0 +1,1 @@
+https://zenn.dev/blueish/articles/4b2ae3781ade57
