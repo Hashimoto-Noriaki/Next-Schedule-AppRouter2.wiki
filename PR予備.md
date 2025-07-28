@@ -15,6 +15,8 @@ storybook導入
 
 - CI
 
+- Shadcn-ui導入
+
 - Docker マルチステージビルド
 
 - Supabase
