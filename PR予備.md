@@ -9,17 +9,21 @@ npx storybook init --builder @storybook/builder-webpack5
 ```
 storybook導入
 
-- TestingLibrary
+- TestingLibraryまだ
 
 - ESLint Prettier
 
-- CI
+- GitHubActions導入
 
 - Shadcn-ui導入
 
 - Docker マルチステージビルド
 
 - Supabase
+
+- 7/30
+feature/top-page-rafact
+TopPageのリファクタリング
 
 
 
