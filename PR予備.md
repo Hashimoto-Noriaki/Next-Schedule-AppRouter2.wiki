@@ -22,11 +22,6 @@ storybook導入
 - Supabase
 
 - 7/30
-feature/top-page-rafact
-TopPageのリファクタリング
-
-
-- 7/30
 feature/login-page
 ログイン画面作成
 途中　リンクの追加
